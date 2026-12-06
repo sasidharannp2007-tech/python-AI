@@ -1,2 +1,0 @@
-# python-AI
-python learning 
